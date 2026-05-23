@@ -1,0 +1,445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01A000000000000000000101 /* MinimalFyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000001 /* MinimalFyApp.swift */; };
+		01A000000000000000000102 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000002 /* AppDelegate.swift */; };
+		01A000000000000000000103 /* SpotifyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000003 /* SpotifyModels.swift */; };
+		01A000000000000000000104 /* SpotifyToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000004 /* SpotifyToken.swift */; };
+		01A000000000000000000105 /* SpotifyConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000005 /* SpotifyConfiguration.swift */; };
+		01A000000000000000000106 /* SpotifyTokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000006 /* SpotifyTokenStore.swift */; };
+		01A000000000000000000107 /* LocalOAuthServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000007 /* LocalOAuthServer.swift */; };
+		01A000000000000000000108 /* SpotifyAuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000008 /* SpotifyAuthManager.swift */; };
+		01A000000000000000000109 /* SpotifyAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000009 /* SpotifyAPIClient.swift */; };
+		01A00000000000000000010A /* PlaybackViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A00000000000000000000A /* PlaybackViewModel.swift */; };
+		01A00000000000000000010B /* FloatingIslandWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A00000000000000000000B /* FloatingIslandWindowController.swift */; };
+		01A00000000000000000010C /* DynamicIslandView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A00000000000000000000C /* DynamicIslandView.swift */; };
+		01A00000000000000000010E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 01A000000000000000000010 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01A000000000000000000001 /* MinimalFyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinimalFyApp.swift; sourceTree = "<group>"; };
+		01A000000000000000000002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		01A000000000000000000003 /* SpotifyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyModels.swift; sourceTree = "<group>"; };
+		01A000000000000000000004 /* SpotifyToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyToken.swift; sourceTree = "<group>"; };
+		01A000000000000000000005 /* SpotifyConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyConfiguration.swift; sourceTree = "<group>"; };
+		01A000000000000000000006 /* SpotifyTokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyTokenStore.swift; sourceTree = "<group>"; };
+		01A000000000000000000007 /* LocalOAuthServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalOAuthServer.swift; sourceTree = "<group>"; };
+		01A000000000000000000008 /* SpotifyAuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyAuthManager.swift; sourceTree = "<group>"; };
+		01A000000000000000000009 /* SpotifyAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyAPIClient.swift; sourceTree = "<group>"; };
+		01A00000000000000000000A /* PlaybackViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackViewModel.swift; sourceTree = "<group>"; };
+		01A00000000000000000000B /* FloatingIslandWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingIslandWindowController.swift; sourceTree = "<group>"; };
+		01A00000000000000000000C /* DynamicIslandView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DynamicIslandView.swift; sourceTree = "<group>"; };
+		01A00000000000000000000D /* SpotifyConfig.example.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SpotifyConfig.example.plist; sourceTree = "<group>"; };
+		01A00000000000000000000E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		01A00000000000000000000F /* MinimalFy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MinimalFy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		01A000000000000000000010 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		01A000000000000000000201 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		01A000000000000000000301 = {
+			isa = PBXGroup;
+			children = (
+				01A000000000000000000302 /* MinimalFy */,
+				01A000000000000000000303 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		01A000000000000000000302 /* MinimalFy */ = {
+			isa = PBXGroup;
+			children = (
+				01A000000000000000000001 /* MinimalFyApp.swift */,
+				01A000000000000000000002 /* AppDelegate.swift */,
+				01A000000000000000000010 /* Assets.xcassets */,
+				01A000000000000000000304 /* Config */,
+				01A000000000000000000305 /* Models */,
+				01A000000000000000000306 /* Services */,
+				01A000000000000000000307 /* ViewModels */,
+				01A000000000000000000308 /* Views */,
+				01A000000000000000000309 /* Window */,
+				01A00000000000000000000E /* Info.plist */,
+			);
+			path = MinimalFy;
+			sourceTree = "<group>";
+		};
+		01A000000000000000000303 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				01A00000000000000000000F /* MinimalFy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		01A000000000000000000304 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				01A00000000000000000000D /* SpotifyConfig.example.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		01A000000000000000000305 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				01A000000000000000000003 /* SpotifyModels.swift */,
+				01A000000000000000000004 /* SpotifyToken.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		01A000000000000000000306 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				01A000000000000000000005 /* SpotifyConfiguration.swift */,
+				01A000000000000000000006 /* SpotifyTokenStore.swift */,
+				01A000000000000000000007 /* LocalOAuthServer.swift */,
+				01A000000000000000000008 /* SpotifyAuthManager.swift */,
+				01A000000000000000000009 /* SpotifyAPIClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		01A000000000000000000307 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				01A00000000000000000000A /* PlaybackViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		01A000000000000000000308 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				01A00000000000000000000C /* DynamicIslandView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		01A000000000000000000309 /* Window */ = {
+			isa = PBXGroup;
+			children = (
+				01A00000000000000000000B /* FloatingIslandWindowController.swift */,
+			);
+			path = Window;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		01A000000000000000000401 /* MinimalFy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01A000000000000000000701 /* Build configuration list for PBXNativeTarget "MinimalFy" */;
+			buildPhases = (
+				01A000000000000000000501 /* Sources */,
+				01A000000000000000000201 /* Frameworks */,
+				01A000000000000000000502 /* Resources */,
+				01A000000000000000000503 /* Copy Spotify Config */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MinimalFy;
+			productName = MinimalFy;
+			productReference = 01A00000000000000000000F /* MinimalFy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		01A000000000000000000601 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					01A000000000000000000401 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 01A000000000000000000700 /* Build configuration list for PBXProject "MinimalFy" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 01A000000000000000000301;
+			productRefGroup = 01A000000000000000000303 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				01A000000000000000000401 /* MinimalFy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		01A000000000000000000502 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01A00000000000000000010E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		01A000000000000000000503 /* Copy Spotify Config */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Spotify Config";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/SpotifyConfig.plist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nCONFIG_DIR=\"${SRCROOT}/MinimalFy/Config\"\nSOURCE_CONFIG=\"${CONFIG_DIR}/SpotifyConfig.example.plist\"\nif [ -f \"${CONFIG_DIR}/SpotifyConfig.local.plist\" ]; then\n    SOURCE_CONFIG=\"${CONFIG_DIR}/SpotifyConfig.local.plist\"\nfi\nDESTINATION=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/SpotifyConfig.plist\"\nmkdir -p \"$(dirname \"${DESTINATION}\")\"\ncp \"${SOURCE_CONFIG}\" \"${DESTINATION}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		01A000000000000000000501 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01A000000000000000000101 /* MinimalFyApp.swift in Sources */,
+				01A000000000000000000102 /* AppDelegate.swift in Sources */,
+				01A000000000000000000103 /* SpotifyModels.swift in Sources */,
+				01A000000000000000000104 /* SpotifyToken.swift in Sources */,
+				01A000000000000000000105 /* SpotifyConfiguration.swift in Sources */,
+				01A000000000000000000106 /* SpotifyTokenStore.swift in Sources */,
+				01A000000000000000000107 /* LocalOAuthServer.swift in Sources */,
+				01A000000000000000000108 /* SpotifyAuthManager.swift in Sources */,
+				01A000000000000000000109 /* SpotifyAPIClient.swift in Sources */,
+				01A00000000000000000010A /* PlaybackViewModel.swift in Sources */,
+				01A00000000000000000010B /* FloatingIslandWindowController.swift in Sources */,
+				01A00000000000000000010C /* DynamicIslandView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		01A000000000000000000801 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		01A000000000000000000802 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES_AGGRESSIVE;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		01A000000000000000000803 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MinimalFy/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nikac.MinimalFy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		01A000000000000000000804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MinimalFy/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nikac.MinimalFy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01A000000000000000000700 /* Build configuration list for PBXProject "MinimalFy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01A000000000000000000801 /* Debug */,
+				01A000000000000000000802 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		01A000000000000000000701 /* Build configuration list for PBXNativeTarget "MinimalFy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01A000000000000000000803 /* Debug */,
+				01A000000000000000000804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 01A000000000000000000601 /* Project object */;
+}
